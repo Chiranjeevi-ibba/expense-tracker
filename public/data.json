@@ -1,0 +1,119 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@expense.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "u2",
+      "name": "John Doe",
+      "email": "user@expense.com",
+      "password": "user123",
+      "role": "user",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Food & Dining",
+      "icon": "🍔",
+      "colour": "#FF6B6B",
+      "monthlyBudget": 8000,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "c2",
+      "name": "Transportation",
+      "icon": "🚗",
+      "colour": "#4ECDC4",
+      "monthlyBudget": 3000,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "c3",
+      "name": "Shopping",
+      "icon": "🛍️",
+      "colour": "#45B7D1",
+      "monthlyBudget": 5000,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "c4",
+      "name": "Entertainment",
+      "icon": "🎬",
+      "colour": "#96CEB4",
+      "monthlyBudget": 2000,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "c5",
+      "name": "Health & Medical",
+      "icon": "🏥",
+      "colour": "#FFEAA7",
+      "monthlyBudget": 4000,
+      "active": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "userId": "u2",
+      "title": "Lunch at restaurant",
+      "amount": 450.00,
+      "categoryId": "c1",
+      "date": "2025-06-02",
+      "note": "Team lunch",
+      "createdAt": "2025-06-02T12:00:00.000Z"
+    },
+    {
+      "id": "e2",
+      "userId": "u2",
+      "title": "Uber to office",
+      "amount": 280.00,
+      "categoryId": "c2",
+      "date": "2025-06-02",
+      "note": "",
+      "createdAt": "2025-06-02T09:00:00.000Z"
+    },
+    {
+      "id": "e3",
+      "userId": "u2",
+      "title": "Grocery shopping",
+      "amount": 1200.00,
+      "categoryId": "c3",
+      "date": "2025-06-01",
+      "note": "Monthly groceries",
+      "createdAt": "2025-06-01T18:00:00.000Z"
+    },
+    {
+      "id": "e4",
+      "userId": "u2",
+      "title": "Movie tickets",
+      "amount": 600.00,
+      "categoryId": "c4",
+      "date": "2025-06-01",
+      "note": "Weekend movie",
+      "createdAt": "2025-06-01T20:00:00.000Z"
+    },
+    {
+      "id": "e5",
+      "userId": "u2",
+      "title": "Dinner",
+      "amount": 750.00,
+      "categoryId": "c1",
+      "date": "2025-05-28",
+      "note": "Family dinner",
+      "createdAt": "2025-05-28T19:00:00.000Z"
+    }
+  ]
+}
